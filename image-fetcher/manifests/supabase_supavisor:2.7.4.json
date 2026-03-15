@@ -1,0 +1,184 @@
+[
+	{
+		"Ref": "public.ecr.aws/supabase/supavisor:2.7.4@sha256:439b3ed12e995b97313e7ecbce78c12df3983e8063c03c7bab14f0f22cc051a3",
+		"Descriptor": {
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"digest": "sha256:439b3ed12e995b97313e7ecbce78c12df3983e8063c03c7bab14f0f22cc051a3",
+			"size": 1623,
+			"platform": {
+				"architecture": "amd64",
+				"os": "linux"
+			}
+		},
+		"Raw": "ewogICJzY2hlbWFWZXJzaW9uIjogMiwKICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubWFuaWZlc3QudjEranNvbiIsCiAgImNvbmZpZyI6IHsKICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5jb25maWcudjEranNvbiIsCiAgICAiZGlnZXN0IjogInNoYTI1NjpmOTExMWQ4OGMxOThhYjAzYmE1NTFkNThmYjdkNjFlYWMzNTE5YjI4ZGY5OGMwZjA5YzQzMjU0MzhiMWUxMmVkIiwKICAgICJzaXplIjogMzUyMwogIH0sCiAgImxheWVycyI6IFsKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6Y2Y3OTlhOGRhNjNhN2JiN2YzNzcxNjJkMTBlZDczN2RkMjZiMGUxMTc0YzhhYzVkODlhNWRhNmMxNWRjN2MwNCIsCiAgICAgICJzaXplIjogMzAyNTI1ODgKICAgIH0sCiAgICB7CiAgICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5sYXllci52MS50YXIrZ3ppcCIsCiAgICAgICJkaWdlc3QiOiAic2hhMjU2OjcyNzYyNzFjMTgxNmQ4YmM3Zjk0M2ZmZTVlOTVmOWM1NjM3Y2M3YTgzOGFmNjE5YjY1NzU5Y2E5MzIwY2FjYmEiLAogICAgICAic2l6ZSI6IDI4MDAzNjIyNQogICAgfSwKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6MjU1YTdmMGNhMTAwYTQwZmNlMTYyNGE0YzdmNzVjMWM0OWE1N2Q0MWQ4M2ExZmY5YjNlNjNiNWQ5OGQ3OWUzOSIsCiAgICAgICJzaXplIjogODY0NDY2CiAgICB9LAogICAgewogICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAiZGlnZXN0IjogInNoYTI1Njo2MzU1YjRmMGJjOTA3ODFhZTFhNzFmNGZkMTY0ODc1YzU5ZGIzOWE0ZDJiYTgyM2JlYjE0YWIxM2Q1ODFkMmE4IiwKICAgICAgInNpemUiOiA5MgogICAgfSwKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6YzNiZmQzZGFjM2E4MjZlZmVmYzViZmU4Y2QxZGQzNDllMWRlYTY2OWJjZTBkNzE5MTE3NDNiYTc0ZjdlOGJlNiIsCiAgICAgICJzaXplIjogMTAwCiAgICB9LAogICAgewogICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAiZGlnZXN0IjogInNoYTI1Njo5ZDFmYjYxYTUzODhiM2EyZjM5MWI1NDRkN2ExZmRkMmMxYmJhYWYyOWU3YTVjYmUwZGU0ZGVkYWJmOGJjYzFhIiwKICAgICAgInNpemUiOiAxMzQ2Nzc3MAogICAgfSwKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6MDI0NjEyZjYwZmJkNGIyNThhMjZkZjI0MDcxZWVlYTExODBiMmExMTMzYTc1NzVjZGI2ZDRkZjUwNjZmYmE1OCIsCiAgICAgICJzaXplIjogMjYxCiAgICB9CiAgXQp9",
+		"OCIManifest": {
+			"schemaVersion": 2,
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"config": {
+				"mediaType": "application/vnd.oci.image.config.v1+json",
+				"digest": "sha256:f9111d88c198ab03ba551d58fb7d61eac3519b28df98c0f09c4325438b1e12ed",
+				"size": 3523
+			},
+			"layers": [
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:cf799a8da63a7bb7f377162d10ed737dd26b0e1174c8ac5d89a5da6c15dc7c04",
+					"size": 30252588
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:7276271c1816d8bc7f943ffe5e95f9c5637cc7a838af619b65759ca9320cacba",
+					"size": 280036225
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:255a7f0ca100a40fce1624a4c7f75c1c49a57d41d83a1ff9b3e63b5d98d79e39",
+					"size": 864466
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:6355b4f0bc90781ae1a71f4fd164875c59db39a4d2ba823beb14ab13d581d2a8",
+					"size": 92
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:c3bfd3dac3a826efefc5bfe8cd1dd349e1dea669bce0d71911743ba74f7e8be6",
+					"size": 100
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:9d1fb61a5388b3a2f391b544d7a1fdd2c1bbaaf29e7a5cbe0de4dedabf8bcc1a",
+					"size": 13467770
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:024612f60fbd4b258a26df24071eeea1180b2a1133a7575cdb6d4df5066fba58",
+					"size": 261
+				}
+			]
+		}
+	},
+	{
+		"Ref": "public.ecr.aws/supabase/supavisor:2.7.4@sha256:5c137b6cbc648adb146193bc66e9132209d510c4802154ad54116848d61d960f",
+		"Descriptor": {
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"digest": "sha256:5c137b6cbc648adb146193bc66e9132209d510c4802154ad54116848d61d960f",
+			"size": 567,
+			"platform": {
+				"architecture": "unknown",
+				"os": "unknown"
+			}
+		},
+		"Raw": "ewogICJzY2hlbWFWZXJzaW9uIjogMiwKICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubWFuaWZlc3QudjEranNvbiIsCiAgImNvbmZpZyI6IHsKICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5jb25maWcudjEranNvbiIsCiAgICAiZGlnZXN0IjogInNoYTI1NjowMTUyNzhhOGIwYWJkZDczYTMyMzEzMzQxNDQyZGU3YjhkMzU4YWUyYTgxYzE3NDAzYzZhYzM2OGUzZjhkOTYyIiwKICAgICJzaXplIjogMTY3CiAgfSwKICAibGF5ZXJzIjogWwogICAgewogICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5pbi10b3RvK2pzb24iLAogICAgICAiZGlnZXN0IjogInNoYTI1NjoxYTAyMDU2Y2MzZWFjYTkxNDEzZTY5ZTY3MmI2NTI3MTBiZmE2YWI3YTAyYjIwMDU2NjM0NzBlZTY2MzgxNWQ4IiwKICAgICAgInNpemUiOiAyNDc0NiwKICAgICAgImFubm90YXRpb25zIjogewogICAgICAgICJpbi10b3RvLmlvL3ByZWRpY2F0ZS10eXBlIjogImh0dHBzOi8vc2xzYS5kZXYvcHJvdmVuYW5jZS92MC4yIgogICAgICB9CiAgICB9CiAgXQp9",
+		"OCIManifest": {
+			"schemaVersion": 2,
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"config": {
+				"mediaType": "application/vnd.oci.image.config.v1+json",
+				"digest": "sha256:015278a8b0abdd73a32313341442de7b8d358ae2a81c17403c6ac368e3f8d962",
+				"size": 167
+			},
+			"layers": [
+				{
+					"mediaType": "application/vnd.in-toto+json",
+					"digest": "sha256:1a02056cc3eaca91413e69e672b652710bfa6ab7a02b2005663470ee663815d8",
+					"size": 24746,
+					"annotations": {
+						"in-toto.io/predicate-type": "https://slsa.dev/provenance/v0.2"
+					}
+				}
+			]
+		}
+	},
+	{
+		"Ref": "public.ecr.aws/supabase/supavisor:2.7.4@sha256:4c543f253c6c7865187e0fc7b11f2d1f5d38239b7862aa0449c0f430b8fbdc68",
+		"Descriptor": {
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"digest": "sha256:4c543f253c6c7865187e0fc7b11f2d1f5d38239b7862aa0449c0f430b8fbdc68",
+			"size": 1623,
+			"platform": {
+				"architecture": "arm64",
+				"os": "linux"
+			}
+		},
+		"Raw": "ewogICJzY2hlbWFWZXJzaW9uIjogMiwKICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubWFuaWZlc3QudjEranNvbiIsCiAgImNvbmZpZyI6IHsKICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5jb25maWcudjEranNvbiIsCiAgICAiZGlnZXN0IjogInNoYTI1NjoyYzdlZWYwNTE2NDk1OTY3NjJiMWVlMmM1ZTQzYjQ5N2FmY2Q5ZmM2NWE2ZTFmMjEwNDZkZDViMjhkMmNjMWVlIiwKICAgICJzaXplIjogMzUyMwogIH0sCiAgImxheWVycyI6IFsKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6OTIyNWEyYTgwOGU4NzQ0NDllZTgyMmEyODI4ODJhM2MzMzFhYWQyZjUwOTNjMTA2MmUxNjQ5NGQ4YmNlM2U5YSIsCiAgICAgICJzaXplIjogMjg3NDQ4MTAKICAgIH0sCiAgICB7CiAgICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5sYXllci52MS50YXIrZ3ppcCIsCiAgICAgICJkaWdlc3QiOiAic2hhMjU2OjZhNjczNzgwNGFjNjk3MGIzZjRhZjUyOWFkYmNmYWM2NWE1MWExMzk5NTE1YmEwZGJjNDRlYmVlN2ZmZmExNmIiLAogICAgICAic2l6ZSI6IDI1ODEwMzYyMQogICAgfSwKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6YjdjODNkNDgwYTcwNGExNTgwNmY3MWRlZDg1YjQ4ZDk2OGEwZjZmZjg2NjA2MjMyMzM4MGQwYWU1YmRjYjlhZCIsCiAgICAgICJzaXplIjogODY0NDc3CiAgICB9LAogICAgewogICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAiZGlnZXN0IjogInNoYTI1NjpiZTU5NTE1N2JlMTA5YTgxYzk2OGFjODJlMjljMjJiY2FiMmFlY2JmNzAyYjZhMzRiNzA1MzQ4NGVjNjE0MWQ1IiwKICAgICAgInNpemUiOiA5MwogICAgfSwKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6NTEwOTg1MjAwOThlNDNkZjU5YzhiZWUxZTg1YWY4ZWY3MGVhYzM1MmIzNjZhMDM1YzIyMTFjZmQzZTZlMTU4OCIsCiAgICAgICJzaXplIjogMTAxCiAgICB9LAogICAgewogICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubGF5ZXIudjEudGFyK2d6aXAiLAogICAgICAiZGlnZXN0IjogInNoYTI1NjpkYjA5ZGZiYzExMGFhYWI4NjYyZDlhODQxZTRlYzYxNmZmMjIxNmM3NTI5MzlmNWRkMjMxZDQyZjU2ODQ0NDdlIiwKICAgICAgInNpemUiOiAxMzM0NzEyNAogICAgfSwKICAgIHsKICAgICAgIm1lZGlhVHlwZSI6ICJhcHBsaWNhdGlvbi92bmQub2NpLmltYWdlLmxheWVyLnYxLnRhcitnemlwIiwKICAgICAgImRpZ2VzdCI6ICJzaGEyNTY6NTBlYTNhNmZiYjVkN2Y0YWMwNWExOTVlMDc2ODRlZTI0MTNhOWI2NzJmZmQ2ZDc5MGNlNDExNWJhMDllZjgxMSIsCiAgICAgICJzaXplIjogMjYwCiAgICB9CiAgXQp9",
+		"OCIManifest": {
+			"schemaVersion": 2,
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"config": {
+				"mediaType": "application/vnd.oci.image.config.v1+json",
+				"digest": "sha256:2c7eef051649596762b1ee2c5e43b497afcd9fc65a6e1f21046dd5b28d2cc1ee",
+				"size": 3523
+			},
+			"layers": [
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:9225a2a808e874449ee822a282882a3c331aad2f5093c1062e16494d8bce3e9a",
+					"size": 28744810
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:6a6737804ac6970b3f4af529adbcfac65a51a1399515ba0dbc44ebee7fffa16b",
+					"size": 258103621
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:b7c83d480a704a15806f71ded85b48d968a0f6ff866062323380d0ae5bdcb9ad",
+					"size": 864477
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:be595157be109a81c968ac82e29c22bcab2aecbf702b6a34b7053484ec6141d5",
+					"size": 93
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:51098520098e43df59c8bee1e85af8ef70eac352b366a035c2211cfd3e6e1588",
+					"size": 101
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:db09dfbc110aaab8662d9a841e4ec616ff2216c752939f5dd231d42f5684447e",
+					"size": 13347124
+				},
+				{
+					"mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+					"digest": "sha256:50ea3a6fbb5d7f4ac05a195e07684ee2413a9b672ffd6d790ce4115ba09ef811",
+					"size": 260
+				}
+			]
+		}
+	},
+	{
+		"Ref": "public.ecr.aws/supabase/supavisor:2.7.4@sha256:14358b2a4b4ec28a3af90eede2e5b2a537187b5ea4a1e8928c54185baf779fe5",
+		"Descriptor": {
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"digest": "sha256:14358b2a4b4ec28a3af90eede2e5b2a537187b5ea4a1e8928c54185baf779fe5",
+			"size": 567,
+			"platform": {
+				"architecture": "unknown",
+				"os": "unknown"
+			}
+		},
+		"Raw": "ewogICJzY2hlbWFWZXJzaW9uIjogMiwKICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5vY2kuaW1hZ2UubWFuaWZlc3QudjEranNvbiIsCiAgImNvbmZpZyI6IHsKICAgICJtZWRpYVR5cGUiOiAiYXBwbGljYXRpb24vdm5kLm9jaS5pbWFnZS5jb25maWcudjEranNvbiIsCiAgICAiZGlnZXN0IjogInNoYTI1NjowODEwMGRhOGY0ODIzMjk0NjRhNDU0NTBlYTQ3MDUyNGNiMjU3Mjg2MTlkZWZjN2UwMTdiZTkyNzM5ZTVjNGMwIiwKICAgICJzaXplIjogMTY3CiAgfSwKICAibGF5ZXJzIjogWwogICAgewogICAgICAibWVkaWFUeXBlIjogImFwcGxpY2F0aW9uL3ZuZC5pbi10b3RvK2pzb24iLAogICAgICAiZGlnZXN0IjogInNoYTI1NjowOTAyZDE0MzYwNGI0NmFjM2ZkMWU5YzBiNmUxYjk3YmViOWVmNDI4ODhkMjYwNmZkYTk2ZWNiMGQyZGRhOTdkIiwKICAgICAgInNpemUiOiAyNDc0NSwKICAgICAgImFubm90YXRpb25zIjogewogICAgICAgICJpbi10b3RvLmlvL3ByZWRpY2F0ZS10eXBlIjogImh0dHBzOi8vc2xzYS5kZXYvcHJvdmVuYW5jZS92MC4yIgogICAgICB9CiAgICB9CiAgXQp9",
+		"OCIManifest": {
+			"schemaVersion": 2,
+			"mediaType": "application/vnd.oci.image.manifest.v1+json",
+			"config": {
+				"mediaType": "application/vnd.oci.image.config.v1+json",
+				"digest": "sha256:08100da8f482329464a45450ea470524cb25728619defc7e017be92739e5c4c0",
+				"size": 167
+			},
+			"layers": [
+				{
+					"mediaType": "application/vnd.in-toto+json",
+					"digest": "sha256:0902d143604b46ac3fd1e9c0b6e1b97beb9ef42888d2606fda96ecb0d2dda97d",
+					"size": 24745,
+					"annotations": {
+						"in-toto.io/predicate-type": "https://slsa.dev/provenance/v0.2"
+					}
+				}
+			]
+		}
+	}
+]
