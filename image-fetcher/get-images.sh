@@ -7,47 +7,101 @@ fix_filename() {
 }
 
 run_or_cache() {
+  local quiet=''
+  if [[ "$1" == "-q" ]]; then
+    quiet=1
+    shift
+  fi
+
   local filename="$1"; shift
   if [[ ! -f "$filename" ]]; then
     "$@" > "$filename"
   fi
-  cat "$filename"
+
+  if [[ -z "$quiet" ]]; then
+    cat "$filename"
+  fi
 }
 
-query_file() {
+query_content() {
   echo "$1" | jq -r "$2"
 }
 
-services=$(run_or_cache "services.json" npx supabase services -o json)
+bytes_to_unit() {
+  local bytes="$1"; shift
+  local unit="$1"; shift
+  case "$unit" in
+    "GB")
+      printf "%s" $(echo "scale=6; $bytes/(10000*100000)" | bc)
+      ;;
+    "MB"|*) # default
+      printf "%s" $(echo "scale=6; $bytes/(1000*1000)" | bc)
+      ;;
+  esac
+}
 
-images=$(query_file "$services" '.[] | .name + ":" + .local')
+src=$(dirname $BASH_SOURCE)
 aws_domain="public.ecr.aws/"
+images_output="$src/images"
+manifests_output="$src/manifests"
+services_output="$src/services.json"
 
-total=0
+confirm=''
+download=''
+verbose=''
 
-images_output=images/
-mkdir -p "$images_output"
+until [[ $# -eq 0 ]]; do
+  case "$1" in
+    --confirm)
+      confirm=1; shift
+      ;;
+    -d|--download)
+      download=1; shift
+      ;;
+    -v|--verbose)
+      verbose=1; shift
+      ;;
+    *)
+      shift
+      ;;
+  esac
+done
+
+run_or_cache -q "$services_output" npx supabase services -o json
+
+images=$(jq -r '.[] | .name + ":" + .local' "$services_output")
+
+total_bytes=0
+
+mkdir -p "$images_output" "$manifests_output"
 
 for image in $images; do
-  tarball_file="images/$(fix_filename "${image%:*}.tar")"
-  manifest_file="manifests/$(fix_filename $image).json"
+  tarball_file="$images_output/$(fix_filename "${image%:*}.tar")"
+  manifest_file="$manifests_output/$(fix_filename $image).json"
 
   printf "%s\n" $image
 
   [[ "$image" == supabase/* ]] && image="$aws_domain$image"
   manifest=$(run_or_cache "$manifest_file" docker manifest inspect -v "$image")
 
-  amd64_manifest=$(query_file "$manifest" '.[] | select(.Descriptor.platform.architecture == "amd64")')
-  size=$(query_file "$amd64_manifest" '[ (.OCIManifest // .SchemaV2Manifest).layers.[].size ] | add')
-  printf "%s\n" "  size: $(printf '%.2f' "$(echo "scale=6; $size/(1000*1000)" | bc)") MB"
-  total=$(($total + $size))
+  amd64_manifest=$(query_content "$manifest" '.[] | select(.Descriptor.platform.architecture == "amd64")')
+  size=$(query_content "$amd64_manifest" '[ (.OCIManifest // .SchemaV2Manifest).layers.[].size ] | add')
+  printf "%s\n" "  download size: $(bytes_to_unit "$size" "MB") MB"
+  total_bytes=$(($total_bytes + $size))
 
-  if [[ ! -f "$tarball_file" ]]; then
-    echo crane pull "$image" "$tarball_file" --platform linux/amd64 "||" rm "$tarball_file"
+  if [[ -f "$tarball_file" ]]; then
+    printf "  tar : %s\n" "$tarball_file"
+  elif [[ -n "$download" ]]; then
+    printf "  downloading... %s" "$image"
+    [[ -n "$verbose" ]] && printf "%s" "$tarball_file"
+    printf "\n"
+    cmd="crane pull '$image' '$tarball_file' --platform linux/amd64 || rm '$tarball_file'"
+    echo $cmd
+    [[ -n "$confirm" ]] && eval $cmd
   fi
-  tarball_size=$(stat -c%s "$tarball_file" 2> /dev/null || echo 0)
-  tarball_size=$(echo "scale=6; $tarball_size/(1000*1000)" | bc)
-  printf "  tar : %s -> %s\n" "$tarball_file" "$tarball_size"
+
+  printf "\n"
 done
-total=$(echo "scale=3; $total/(10000*100000)" | bc)
-echo "Total: $total GB"
+
+total_gb=$(bytes_to_unit "$total_bytes" "GB")
+echo "Total: $total_gb GB"
